@@ -41,8 +41,8 @@ Futures data is derived from [`pysystemtrade`](https://github.com/pst-group/pysy
 ## Quick Start
 ```bash
 pip install -r requirements.txt
-# Place the 4 CSV files inside data/
 python run_experiment.py
+pytest -v
 ```
 
 ## License
